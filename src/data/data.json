@@ -1,0 +1,252 @@
+[
+  {
+    "titulo": "Arquitectura OSI explicada",
+    "etiqueta": [
+      "networking",
+      "teoria"
+    ],
+    "contenido": "El modelo OSI divide las comunicaciones de red en siete capas que permiten estandarizar el flujo de datos entre dispositivos. Desde la capa física, encargada del cableado y señales eléctricas, hasta la capa de aplicación donde viven protocolos como HTTP. Comprender el modelo no implica que Internet funcione exactamente así, pero ayuda a diagnosticar problemas y visualizar el rol de cada tecnología dentro de la transmisión de información.",
+    "fecha_entrada": "2025-11-02T14:21:00",
+    "fecha_modificacion": "2025-11-02T18:33:00"
+  },
+  {
+    "titulo": "Explicación detallada de los Routers",
+    "etiqueta": [
+      "networking",
+      "hardware"
+    ],
+    "contenido": "Un router dirige paquetes entre redes distintas usando tablas de encaminamiento. Su labor principal es decidir la ruta óptima según métricas como distancia, latencia o congestión. En redes domésticas, además, actúa como servidor DHCP, firewall básico y punto de acceso WiFi. Los routers modernos combinan funciones de capas altas, pero su esencia sigue siendo la misma: escoger el camino correcto para cada paquete.",
+    "fecha_entrada": "2025-11-03T11:55:00",
+    "fecha_modificacion": "2025-11-03T12:41:00"
+  },
+  {
+    "titulo": "Tipos de cables de red y cómo elegirlos",
+    "etiqueta": [
+      "networking",
+      "medios"
+    ],
+    "contenido": "El cableado de par trenzado se clasifica en categorías como Cat5e, Cat6, Cat6a y Cat7. La diferencia principal está en el blindaje y la frecuencia soportada, lo que afecta la velocidad máxima y la distancia útil. El trenzado reduce interferencias electromagnéticas, pero cuando el entorno es muy ruidoso las versiones con blindaje (STP) se vuelven necesarias. Elegir el cable correcto evita cuellos de botella en redes gigabit o superiores.",
+    "fecha_entrada": "2025-11-04T09:02:00",
+    "fecha_modificacion": "2025-11-04T09:50:00"
+  },
+  {
+    "titulo": "Guía extensa sobre Switches gestionables",
+    "etiqueta": [
+      "networking",
+      "hardware"
+    ],
+    "contenido": "Los switches gestionables permiten configurar VLANs, QoS, agregación de enlaces, monitorización SNMP y más. A diferencia de los modelos no gestionables, dan control fino sobre el flujo de datos y permiten segmentar una red grande sin necesidad de múltiples routers. Son esenciales en oficinas, centros de datos y cualquier entorno que requiera control detallado del tráfico.",
+    "fecha_entrada": "2025-11-05T16:22:00",
+    "fecha_modificacion": "2025-11-06T11:03:00"
+  },
+  {
+    "titulo": "Bases sólidas de HTML semántico",
+    "etiqueta": [
+      "frontend",
+      "html"
+    ],
+    "contenido": "HTML semántico significa usar las etiquetas correctas para cada tipo de contenido: encabezados, artículos, navegación, secciones y tablas estructuradas. Esto mejora la accesibilidad, ayuda a los motores de búsqueda y hace que el código sea más fácil de mantener. Además, trabajar con estructura semántica evita depender de divs para todo, lo que suele producir una mezcla desordenada y difícil de interpretar.",
+    "fecha_entrada": "2025-11-05T19:30:00",
+    "fecha_modificacion": "2025-11-07T08:10:00"
+  },
+  {
+    "titulo": "Tailwind: patrones de diseño frecuentes",
+    "etiqueta": [
+      "frontend",
+      "tailwind"
+    ],
+    "contenido": "Tailwind facilita crear interfaces coherentes usando utilidades atómicas. Para evitar que los proyectos se vuelvan un festival de clases sueltas, conviene definir componentes reutilizables, configurar theme y extender el sistema de colores. El enfoque utility-first exige disciplina: hay que identificar patrones visuales repetitivos y convertirlos en clases personalizadas o componentes UI.",
+    "fecha_entrada": "2025-11-07T09:45:00",
+    "fecha_modificacion": "2025-11-07T12:32:00"
+  },
+  {
+    "titulo": "React: cómo funcionan los renders",
+    "etiqueta": [
+      "frontend",
+      "react"
+    ],
+    "contenido": "React no vuelve a renderizar todo el árbol sin control; usa un algoritmo interno llamado reconciliación para decidir qué cambiar. Cada render es una recalculación del estado UI, pero gracias al Virtual DOM el costo se mantiene bajo. Una comprensión profunda del ciclo de render evita sorpresas como renders innecesarios, loops infinitos o componentes que se actualizan cuando no deberían.",
+    "fecha_entrada": "2025-11-08T10:05:00",
+    "fecha_modificacion": "2025-11-09T09:29:00"
+  },
+  {
+    "titulo": "React Hooks: uso avanzado",
+    "etiqueta": [
+      "frontend",
+      "react"
+    ],
+    "contenido": "Hooks como useMemo y useCallback permiten optimizar procesos costosos y evitar recrear funciones que gatillan renders. El truco está en no usarlos a ciegas: optimizar en exceso genera complejidad innecesaria. El patrón ideal es medir antes de optimizar. Además, los custom hooks permiten encapsular lógica reutilizable de forma elegante, haciéndolos uno de los pilares del estilo moderno de React.",
+    "fecha_entrada": "2025-11-08T17:13:00",
+    "fecha_modificacion": "2025-11-09T10:41:00"
+  },
+  {
+    "titulo": "Node.js y el Event Loop explicado con claridad",
+    "etiqueta": [
+      "backend",
+      "node"
+    ],
+    "contenido": "Node usa un único hilo principal para ejecutar operaciones JavaScript, mientras delega tareas pesadas o I/O en hilos internos. El event loop gestiona cuándo ejecutar callbacks y promesas pendientes, evitando bloquear la ejecución. Comprender este mecanismo es clave para escribir servidores eficientes, especialmente al diseñar funciones que interactúan con la red o el sistema de archivos.",
+    "fecha_entrada": "2025-11-09T13:21:00",
+    "fecha_modificacion": "2025-11-10T08:12:00"
+  },
+  {
+    "titulo": "Express: mejores prácticas para APIs",
+    "etiqueta": [
+      "backend",
+      "node"
+    ],
+    "contenido": "Express es flexible hasta el extremo, lo que significa que también es fácil escribir APIs desordenadas. Conviene separar rutas, controladores y servicios, mantener middlewares concisos y manejar errores mediante una capa unificada. Autenticación y validación deben centralizarse para evitar inconsistencias. Un buen diseño inicial ahorra dolores de cabeza a largo plazo.",
+    "fecha_entrada": "2025-11-10T09:02:00",
+    "fecha_modificacion": "2025-11-11T07:55:00"
+  },
+  {
+    "titulo": "Python: comprensión profunda de listas",
+    "etiqueta": [
+      "python",
+      "fundamentos"
+    ],
+    "contenido": "Las listas en Python son arreglos dinámicos que pueden crecer automáticamente. Internamente almacenan referencias, no valores, lo que permite mezclar tipos pero también genera confusiones con mutabilidad. Las list comprehensions permiten generar listas nuevas de forma declarativa, y combinadas con condicionales o funciones producen código limpio y compacto.",
+    "fecha_entrada": "2025-11-11T14:44:00",
+    "fecha_modificacion": "2025-11-11T17:12:00"
+  },
+  {
+    "titulo": "Python asincrónico a profundidad",
+    "etiqueta": [
+      "python",
+      "async"
+    ],
+    "contenido": "El ecosistema async de Python se basa en coroutines que cooperan entre sí cediendo el control cuando esperan operaciones I/O. Esto permite manejar miles de conexiones sin necesidad de hilos pesados. Sin embargo, la librería estándar no es totalmente async, por lo que a veces hay que recurrir a versiones async de módulos como httpx o aiopg. Es un modelo potente, pero exige disciplina al mezclar código sync y async.",
+    "fecha_entrada": "2025-11-12T08:20:00",
+    "fecha_modificacion": "2025-11-13T09:10:00"
+  },
+  {
+    "titulo": "PostgreSQL: índices y rendimiento",
+    "etiqueta": [
+      "bases_de_datos",
+      "postgresql"
+    ],
+    "contenido": "Los índices aceleran las búsquedas pero ralentizan las inserciones, por lo que hay que crearlos con criterio. PostgreSQL soporta índices B-tree, Hash, GIN y GiST, cada uno útil para distintos tipos de consultas. Analizar planes de ejecución mediante EXPLAIN es esencial para entender por qué una consulta es lenta y qué índice la beneficiará realmente.",
+    "fecha_entrada": "2025-11-13T10:51:00",
+    "fecha_modificacion": "2025-11-14T07:49:00"
+  },
+  {
+    "titulo": "SQLite: cuándo usarlo y cuándo evitarlo",
+    "etiqueta": [
+      "bases_de_datos",
+      "sqlite"
+    ],
+    "contenido": "SQLite es perfecto para aplicaciones pequeñas, desarrollo local, móviles y herramientas internas. Su archivo único es práctico pero se convierte en un cuello de botella cuando hay demasiadas escrituras simultáneas. Aunque soporta ACID, no está diseñado para cargas distribuidas. La regla general: si necesitas escalar horizontalmente o soportar cientos de conexiones, no es la opción adecuada.",
+    "fecha_entrada": "2025-11-14T11:03:00",
+    "fecha_modificacion": "2025-11-14T17:42:00"
+  },
+  {
+    "titulo": "Linux: gestión de permisos explicada",
+    "etiqueta": [
+      "linux",
+      "sistema"
+    ],
+    "contenido": "Los permisos en Linux se basan en tres grupos: dueño, grupo y otros. Cada uno puede tener permisos de lectura, escritura y ejecución, representados por bits o letras. Comandos como chmod, chown y chgrp permiten modificar estas atribuciones. Para sistemas multiusuario, los permisos correctos evitan fallos de seguridad, escaladas accidentales de privilegios o bloqueos por archivos inaccesibles.",
+    "fecha_entrada": "2025-11-15T09:14:00",
+    "fecha_modificacion": "2025-11-16T07:50:00"
+  },
+  {
+    "titulo": "Linux: procesos y señales",
+    "etiqueta": [
+      "linux",
+      "profundidad"
+    ],
+    "contenido": "Un proceso es una instancia de un programa en ejecución. Las señales permiten controlar su comportamiento: SIGKILL lo detiene sin preguntar, SIGTERM solicita terminación ordenada, y SIGINT interrumpe como si se presionara Ctrl+C. Comprender el ciclo de vida de un proceso ayuda a depurar servicios, especialmente cuando se combinan systemd, scripts y contenedores.",
+    "fecha_entrada": "2025-11-16T10:03:00",
+    "fecha_modificacion": "2025-11-16T11:22:00"
+  },
+  {
+    "titulo": "SSH: buenas prácticas de conexión",
+    "etiqueta": [
+      "linux",
+      "seguridad"
+    ],
+    "contenido": "Deshabilitar el acceso por contraseña y usar claves públicas reduce significativamente ataques por fuerza bruta. La configuración de ~/.ssh/config permite definir hosts abreviados, puertos personalizados y jumps hosts sin repetir parámetros. Activar fail2ban en servidores expuestos agrega una capa extra que bloquea IPs maliciosas automáticamente.",
+    "fecha_entrada": "2025-11-17T12:55:00",
+    "fecha_modificacion": "2025-11-18T09:00:00"
+  },
+  {
+    "titulo": "Introducción a Docker",
+    "etiqueta": [
+      "devops",
+      "contenedores"
+    ],
+    "contenido": "Docker permite empaquetar una aplicación y todas sus dependencias en una imagen que puede correr en cualquier sistema compatible. Esto facilita reproducir entornos, desplegar aplicaciones y mantener versiones estables. Las imágenes se construyen en capas, lo que reduce tamaño y acelera descargas. Es una herramienta poderosa, pero mal usada puede llevar a contenedores gigantescos o configuraciones frágiles.",
+    "fecha_entrada": "2025-11-17T15:30:00",
+    "fecha_modificacion": "2025-11-18T11:42:00"
+  },
+  {
+    "titulo": "Docker Compose para proyectos grandes",
+    "etiqueta": [
+      "devops",
+      "contenedores"
+    ],
+    "contenido": "Compose permite orquestar múltiples contenedores como una sola unidad: base de datos, backend, frontend, workers y más. Define redes internas y volúmenes persistentes, lo que simplifica el despliegue y la integración entre servicios. Es ideal para desarrollo, aunque en producción suele complementarse con herramientas como Kubernetes o Nomad según la escala del proyecto.",
+    "fecha_entrada": "2025-11-18T13:10:00",
+    "fecha_modificacion": "2025-11-19T09:17:00"
+  },
+  {
+    "titulo": "Fundamentos de Git: ramas y merges",
+    "etiqueta": [
+      "versionado",
+      "git"
+    ],
+    "contenido": "Git permite crear ramas para trabajar en cambios sin afectar la versión principal. Un merge combina ramas, pero puede generar conflictos cuando se editan las mismas líneas en archivos distintos. Resolverlos requiere entender la intención detrás de cada cambio, no solo elegir una de las dos versiones. Las ramas facilitan experimentación sin arruinar el proyecto.",
+    "fecha_entrada": "2025-11-19T07:50:00",
+    "fecha_modificacion": "2025-11-19T11:23:00"
+  },
+  {
+    "titulo": "Git Rebase explicado sin dolor",
+    "etiqueta": [
+      "versionado",
+      "git"
+    ],
+    "contenido": "Rebase reescribe el historial aplicando tus commits arriba del historial de otra rama. Esto produce un historial más limpio y lineal, pero puede ser destructivo si se usa en ramas compartidas. El uso correcto es en ramas personales o feature branches, donde permite reorganizar commits antes de mezclar cambios en la rama principal.",
+    "fecha_entrada": "2025-11-19T13:33:00",
+    "fecha_modificacion": "2025-11-20T08:42:00"
+  },
+  {
+    "titulo": "Buenas prácticas para APIs REST",
+    "etiqueta": [
+      "backend",
+      "arquitectura"
+    ],
+    "contenido": "Una API REST debe tener rutas consistentes, usar métodos HTTP correctamente y retornar códigos de estado coherentes. La validación de datos es esencial y debe ser estricta, pero con mensajes claros. Las respuestas deben ser predecibles, idealmente usando formatos estándar y evitando campos innecesarios. Una API bien diseñada reduce confusión e integra mejor con frontend u otros servicios.",
+    "fecha_entrada": "2025-11-20T12:55:00",
+    "fecha_modificacion": "2025-11-20T15:14:00"
+  },
+  {
+    "titulo": "JWT: cuándo usarlo y cuándo evitarlo",
+    "etiqueta": [
+      "backend",
+      "seguridad"
+    ],
+    "contenido": "JWT permite autenticar usuarios sin guardar sesiones en el servidor, lo que facilita sistemas distribuidos. Sin embargo, su tamaño grande lo hace poco práctico para transmisiones frecuentes y su inmutabilidad impide revocar tokens fácilmente. Es ideal para autenticación stateless, pero no cuando se necesita cerrar sesión inmediatamente o invalidar tokens en masa.",
+    "fecha_entrada": "2025-11-21T09:11:00",
+    "fecha_modificacion": "2025-11-21T10:48:00"
+  },
+  {
+    "titulo": "Cómo escribir documentación técnica clara",
+    "etiqueta": [
+      "escritura",
+      "tecnico"
+    ],
+    "contenido": "La documentación eficaz combina precisión con claridad. Debe explicar el qué, el por qué y el cómo sin abrumar. Ejemplos prácticos, advertencias de errores comunes y diagramas ayudan a que el lector entienda más rápido. Mantener una estructura consistente evita que el documento se convierta en un laberinto de información sin orden.",
+    "fecha_entrada": "2025-11-22T14:02:00",
+    "fecha_modificacion": "2025-11-22T17:44:00"
+  },
+  {
+    "titulo": "Análisis de rendimiento en aplicaciones web",
+    "etiqueta": [
+      "web",
+      "rendimiento"
+    ],
+    "contenido": "Optimizar una app web requiere medir tiempos de carga, tamaño de recursos, latencia de API y comportamiento del usuario. Herramientas como Lighthouse, WebPageTest o el panel de rendimiento del navegador permiten visualizar cuellos de botella. Las mejoras suelen consistir en reducir JavaScript, optimizar imágenes, cachear recursos y minimizar viajes al servidor.",
+    "fecha_entrada": "2025-11-23T08:10:00",
+    "fecha_modificacion": "2025-11-23T12:33:00"
+  }
+]
