@@ -1,7 +1,13 @@
+import Sidebar from './components/sidebar.jsx'
+import Details from './components/details.jsx'
+
 function App() {
   return (
-  <h1>hola!!!</h1>
-  )
+    <div>
+    <Sidebar/>
+    <Details/> 
+    </div>
+  )  
 }
 
 export default App
